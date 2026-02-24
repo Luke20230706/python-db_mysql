@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/py01" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/py02" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/py03" isTestSource="false" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.14 (db_mysql)" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
